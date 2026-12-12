@@ -1,0 +1,10 @@
+# Secrets & données personnelles — ne jamais commiter
+.spotify_token.json
+match_cache.json
+rapports/
+browser.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
