@@ -1,13 +1,38 @@
 # Spotify → spotatui (playlists YouTube locales)
 
-Convertit tes playlists Spotify (Liked Songs inclus) en playlists de la source
-YouTube de spotatui, **sans Premium et sans compte YouTube** : le script écrit
-directement `~/.config/spotatui/youtube_playlists.yml`, le fichier que spotatui
-lit dans l'onglet YouTube (format vérifié dans les sources :
+Convertit tes playlists Spotify (Liked Songs inclus, via ton export officiel)
+en playlists de la source YouTube de spotatui, **sans connexion à un compte
+YouTube** : le script écrit directement
+`~/.config/spotatui/youtube_playlists.yml`, le fichier que spotatui lit dans
+l'onglet YouTube (format vérifié dans les sources :
 `src/infra/youtube/playlists.rs`, v2).
 
 Zéro dépendance à installer (bibliothèque standard Python 3). Il faut `yt-dlp`
 pour la lecture dans spotatui (déjà installé sur cette machine).
+
+## Cadre d'utilisation (important)
+
+> **Usage personnel uniquement.** Cet outil sert à importer, pour un usage
+> privé, des playlists **publiques** ou issues de **ton propre export Spotify**
+> vers le format local de spotatui. Il n'est affilié ni à Spotify, ni à
+> YouTube/Google, ni à spotatui.
+>
+> Il **ne contourne pas** l'abonnement Spotify Premium : aucun flux audio
+> Spotify n'est lu ni téléchargé par ce script (uniquement des références
+> `video_id` YouTube sont écrites). Le mode Web API requiert un compte
+> propriétaire Premium (depuis fév. 2026) et l'autorisation du titulaire du
+> compte ; les modes publics ne lisent que des pages/playlist publiques.
+>
+> La lecture se fait ensuite dans spotatui via YouTube/`yt-dlp`, soumis à leurs
+> conditions d'utilisation : à toi de vérifier la conformité de ton usage.
+> Aucune redistribution de contenu. Fourni « tel quel », sans garantie ;
+> l'utilisateur est seul responsable de son usage et du respect des conditions
+> des plateformes et des lois applicables.
+>
+> *Personal use only. Not affiliated with Spotify, YouTube/Google or spotatui.
+> This tool does not bypass Spotify Premium: it writes YouTube `video_id`
+> references only and downloads no audio. Use at your own responsibility,
+> in compliance with each platform's terms.*
 
 ## Prérequis avant l'écriture réelle
 
